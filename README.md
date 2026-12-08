@@ -10,7 +10,7 @@ Most software fails after launch. I build systems properly, hand clients their c
 
 | Project | What it is | |
 |---|---|---|
-| **Universal ClockIn** | Scheduling, time clock and payroll review for a Minnesota home care provider. 122 active staff clock in from their phones with location checks. | [Case study](https://femonyastudio.com/portfolio/universal-clockin) · [Site](https://universalclockin.com) |
+| **Universal ClockIn** | Scheduling, time clock and payroll review for a Minnesota home care provider. 122 active staff clock in from their phones with location checks. | [Case study](https://femonyastudio.com/portfolio/universal-clockin) |
 | **Maya Farm** | Website, farm shop and staff records system for a livestock ranch in Kajiado, Kenya. | [Case study](https://femonyastudio.com/portfolio/maya-farm) · [Site](https://mayafarm.org) |
 | **2M Residence** | Rental property website and management system with M-Pesa payments. | [Case study](https://femonyastudio.com/portfolio/2m-residence) |
 | **GVOGS LLC** | Staffing company website with job applications and an admin panel. | [Case study](https://femonyastudio.com/portfolio/gvogs) |
